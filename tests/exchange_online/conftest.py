@@ -3,9 +3,9 @@ from pathlib import Path
 
 import pytest
 
-from freqtrade.constants import Config
-from freqtrade.exchange.exchange import Exchange
-from freqtrade.resolvers.exchange_resolver import ExchangeResolver
+from main.constants import Config
+from main.exchange.exchange import Exchange
+from main.resolvers.exchange_resolver import ExchangeResolver
 from tests.conftest import EXMS, get_default_conf_usdt
 
 

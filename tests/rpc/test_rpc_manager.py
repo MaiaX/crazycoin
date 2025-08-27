@@ -4,9 +4,9 @@ import time
 from collections import deque
 from unittest.mock import MagicMock
 
-from freqtrade.enums import RPCMessageType
-from freqtrade.rpc import RPCManager
-from freqtrade.rpc.api_server.webserver import ApiServer
+from main.enums import RPCMessageType
+from main.rpc import RPCManager
+from main.rpc.api_server.webserver import ApiServer
 from tests.conftest import get_patched_freqtradebot, log_has
 
 

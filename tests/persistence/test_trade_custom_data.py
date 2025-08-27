@@ -3,10 +3,10 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from freqtrade.data.history.history_utils import get_timerange
-from freqtrade.optimize.backtesting import Backtesting
-from freqtrade.persistence import Trade, disable_database_use, enable_database_use
-from freqtrade.persistence.custom_data import CustomDataWrapper
+from main.data.history.history_utils import get_timerange
+from main.optimize.backtesting import Backtesting
+from main.persistence import Trade, disable_database_use, enable_database_use
+from main.persistence.custom_data import CustomDataWrapper
 from tests.conftest import (
     EXMS,
     create_mock_trades_usdt,

@@ -5,9 +5,9 @@ from unittest.mock import MagicMock
 import pytest
 from sqlalchemy import select
 
-from freqtrade.constants import UNLIMITED_STAKE_AMOUNT
-from freqtrade.exceptions import DependencyException
-from freqtrade.persistence import Trade
+from main.constants import UNLIMITED_STAKE_AMOUNT
+from main.exceptions import DependencyException
+from main.persistence import Trade
 from tests.conftest import (
     EXMS,
     create_mock_trades,

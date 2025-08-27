@@ -5,11 +5,11 @@ from unittest.mock import MagicMock, PropertyMock
 
 import pytest
 
-from freqtrade.commands.optimize_commands import start_lookahead_analysis
-from freqtrade.data.history import get_timerange
-from freqtrade.exceptions import OperationalException
-from freqtrade.optimize.analysis.lookahead import Analysis, LookaheadAnalysis
-from freqtrade.optimize.analysis.lookahead_helpers import LookaheadAnalysisSubFunctions
+from main.commands.optimize_commands import start_lookahead_analysis
+from main.data.history import get_timerange
+from main.exceptions import OperationalException
+from main.optimize.analysis.lookahead import Analysis, LookaheadAnalysis
+from main.optimize.analysis.lookahead_helpers import LookaheadAnalysisSubFunctions
 from tests.conftest import EXMS, get_args, log_has_re, patch_exchange
 
 

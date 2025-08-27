@@ -6,12 +6,12 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from freqtrade.configuration import TimeRange
-from freqtrade.data.dataprovider import DataProvider
-from freqtrade.freqai.data_drawer import FreqaiDataDrawer
-from freqtrade.freqai.data_kitchen import FreqaiDataKitchen
-from freqtrade.resolvers import StrategyResolver
-from freqtrade.resolvers.freqaimodel_resolver import FreqaiModelResolver
+from main.configuration import TimeRange
+from main.data.dataprovider import DataProvider
+from main.freqai.data_drawer import FreqaiDataDrawer
+from main.freqai.data_kitchen import FreqaiDataKitchen
+from main.resolvers import StrategyResolver
+from main.resolvers.freqaimodel_resolver import FreqaiModelResolver
 from tests.conftest import get_patched_exchange
 
 

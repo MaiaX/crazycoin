@@ -1,4 +1,4 @@
-from freqtrade_client.ft_rest_client import FtRestClient
+from main_client.ft_rest_client import FtRestClient
 
 
 __version__ = "2025.8-dev"

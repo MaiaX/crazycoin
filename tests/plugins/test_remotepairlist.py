@@ -4,9 +4,9 @@ from unittest.mock import MagicMock, PropertyMock
 import pytest
 import requests
 
-from freqtrade.exceptions import OperationalException
-from freqtrade.plugins.pairlist.RemotePairList import RemotePairList
-from freqtrade.plugins.pairlistmanager import PairListManager
+from main.exceptions import OperationalException
+from main.plugins.pairlist.RemotePairList import RemotePairList
+from main.plugins.pairlistmanager import PairListManager
 from tests.conftest import EXMS, get_patched_exchange, get_patched_freqtradebot, log_has
 
 

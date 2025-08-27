@@ -9,10 +9,10 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from freqtrade.enums import CandleType
-from freqtrade.exchange import timeframe_to_minutes, timeframe_to_prev_date
-from freqtrade.exchange.exchange import timeframe_to_msecs
-from freqtrade.util import dt_floor_day, dt_now, dt_ts
+from main.enums import CandleType
+from main.exchange import timeframe_to_minutes, timeframe_to_prev_date
+from main.exchange.exchange import timeframe_to_msecs
+from main.util import dt_floor_day, dt_now, dt_ts
 from tests.exchange_online.conftest import EXCHANGE_FIXTURE_TYPE, EXCHANGES
 
 

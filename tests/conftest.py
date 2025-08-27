@@ -13,16 +13,16 @@ import pandas as pd
 import pytest
 from xdist.scheduler.loadscope import LoadScopeScheduling
 
-from freqtrade import constants
-from freqtrade.commands import Arguments
-from freqtrade.data.converter import ohlcv_to_dataframe, trades_list_to_df
-from freqtrade.enums import CandleType, MarginMode, SignalDirection, TradingMode
-from freqtrade.exchange import Exchange, timeframe_to_minutes, timeframe_to_seconds
-from freqtrade.freqtradebot import FreqtradeBot
-from freqtrade.persistence import LocalTrade, Order, Trade, init_db
-from freqtrade.resolvers import ExchangeResolver
-from freqtrade.util import dt_now, dt_ts
-from freqtrade.worker import Worker
+from main import constants
+from main.commands import Arguments
+from main.data.converter import ohlcv_to_dataframe, trades_list_to_df
+from main.enums import CandleType, MarginMode, SignalDirection, TradingMode
+from main.exchange import Exchange, timeframe_to_minutes, timeframe_to_seconds
+from main.freqtradebot import FreqtradeBot
+from main.persistence import LocalTrade, Order, Trade, init_db
+from main.resolvers import ExchangeResolver
+from main.util import dt_now, dt_ts
+from main.worker import Worker
 from tests.conftest_trades import (
     leverage_trade,
     mock_trade_1,

@@ -9,18 +9,18 @@ import pytest
 from pandas import DataFrame, Timestamp
 from pandas.testing import assert_frame_equal
 
-from freqtrade.configuration import TimeRange
-from freqtrade.constants import AVAILABLE_DATAHANDLERS
-from freqtrade.data.history.datahandlers.featherdatahandler import FeatherDataHandler
-from freqtrade.data.history.datahandlers.idatahandler import (
+from main.configuration import TimeRange
+from main.constants import AVAILABLE_DATAHANDLERS
+from main.data.history.datahandlers.featherdatahandler import FeatherDataHandler
+from main.data.history.datahandlers.idatahandler import (
     IDataHandler,
     get_datahandler,
     get_datahandlerclass,
 )
-from freqtrade.data.history.datahandlers.jsondatahandler import JsonDataHandler, JsonGzDataHandler
-from freqtrade.data.history.datahandlers.parquetdatahandler import ParquetDataHandler
-from freqtrade.enums import CandleType, TradingMode
-from freqtrade.exceptions import OperationalException
+from main.data.history.datahandlers.jsondatahandler import JsonDataHandler, JsonGzDataHandler
+from main.data.history.datahandlers.parquetdatahandler import ParquetDataHandler
+from main.enums import CandleType, TradingMode
+from main.exceptions import OperationalException
 from tests.conftest import log_has, log_has_re
 
 

@@ -19,18 +19,18 @@ from fastapi.testclient import TestClient
 from requests.auth import _basic_auth_str
 from sqlalchemy import select
 
-from freqtrade.__init__ import __version__
-from freqtrade.enums import CandleType, RunMode, State, TradingMode
-from freqtrade.exceptions import DependencyException, ExchangeError, OperationalException
-from freqtrade.loggers import setup_logging, setup_logging_pre
-from freqtrade.optimize.backtesting import Backtesting
-from freqtrade.persistence import CustomDataWrapper, Trade
-from freqtrade.rpc import RPC
-from freqtrade.rpc.api_server import ApiServer
-from freqtrade.rpc.api_server.api_auth import create_token, get_user_from_token
-from freqtrade.rpc.api_server.uvicorn_threaded import UvicornServer
-from freqtrade.rpc.api_server.webserver_bgwork import ApiBG
-from freqtrade.util.datetime_helpers import format_date
+from main.__init__ import __version__
+from main.enums import CandleType, RunMode, State, TradingMode
+from main.exceptions import DependencyException, ExchangeError, OperationalException
+from main.loggers import setup_logging, setup_logging_pre
+from main.optimize.backtesting import Backtesting
+from main.persistence import CustomDataWrapper, Trade
+from main.rpc import RPC
+from main.rpc.api_server import ApiServer
+from main.rpc.api_server.api_auth import create_token, get_user_from_token
+from main.rpc.api_server.uvicorn_threaded import UvicornServer
+from main.rpc.api_server.webserver_bgwork import ApiBG
+from main.util.datetime_helpers import format_date
 from tests.conftest import (
     CURRENT_TEST_STRATEGY,
     EXMS,

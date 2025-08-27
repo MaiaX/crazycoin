@@ -4,10 +4,10 @@ from unittest.mock import MagicMock
 import pytest
 from pandas import DataFrame, Timestamp
 
-from freqtrade.data.dataprovider import DataProvider
-from freqtrade.enums import CandleType, RunMode
-from freqtrade.exceptions import ExchangeError, OperationalException
-from freqtrade.plugins.pairlistmanager import PairListManager
+from main.data.dataprovider import DataProvider
+from main.enums import CandleType, RunMode
+from main.exceptions import ExchangeError, OperationalException
+from main.plugins.pairlistmanager import PairListManager
 from tests.conftest import EXMS, generate_test_data, get_patched_exchange
 
 

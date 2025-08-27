@@ -10,9 +10,9 @@ import pytest
 from numpy import nan
 from pandas import DataFrame, to_datetime
 
-from freqtrade.constants import DEFAULT_DATAFRAME_COLUMNS
-from freqtrade.enums import CandleType, MarginMode, RunMode, TradingMode
-from freqtrade.exceptions import (
+from main.constants import DEFAULT_DATAFRAME_COLUMNS
+from main.enums import CandleType, MarginMode, RunMode, TradingMode
+from main.exceptions import (
     ConfigurationError,
     DDosProtection,
     DependencyException,
@@ -23,7 +23,7 @@ from freqtrade.exceptions import (
     PricingError,
     TemporaryError,
 )
-from freqtrade.exchange import (
+from main.exchange import (
     Binance,
     Bybit,
     Exchange,
@@ -31,13 +31,13 @@ from freqtrade.exchange import (
     market_is_active,
     timeframe_to_prev_date,
 )
-from freqtrade.exchange.common import (
+from main.exchange.common import (
     API_FETCH_ORDER_RETRY_COUNT,
     API_RETRY_COUNT,
     calculate_backoff,
 )
-from freqtrade.resolvers.exchange_resolver import ExchangeResolver
-from freqtrade.util import dt_now, dt_ts
+from main.resolvers.exchange_resolver import ExchangeResolver
+from main.util import dt_now, dt_ts
 from tests.conftest import (
     EXMS,
     generate_test_data_raw,
@@ -2720,7 +2720,7 @@ async def test__async_get_candle_history(default_conf, mocker, caplog, exchange_
 
 
 async def test__async_kucoin_get_candle_history(default_conf, mocker, caplog):
-    from freqtrade.exchange.common import _reset_logging_mixin
+    from main.exchange.common import _reset_logging_mixin
 
     _reset_logging_mixin()
     caplog.set_level(logging.INFO)

@@ -4,14 +4,14 @@ import sys
 
 import pytest
 
-from freqtrade.exceptions import OperationalException
-from freqtrade.loggers import (
+from main.exceptions import OperationalException
+from main.loggers import (
     FTBufferingHandler,
     FtRichHandler,
     setup_logging,
     setup_logging_pre,
 )
-from freqtrade.loggers.set_log_levels import (
+from main.loggers.set_log_levels import (
     reduce_verbosity_for_bias_tester,
     restore_verbosity_for_bias_tester,
 )

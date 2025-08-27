@@ -11,23 +11,23 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from freqtrade import constants
-from freqtrade.commands.optimize_commands import setup_optimize_configuration, start_backtesting
-from freqtrade.configuration import TimeRange
-from freqtrade.data import history
-from freqtrade.data.btanalysis import BT_DATA_COLUMNS, evaluate_result_multi
-from freqtrade.data.converter import clean_ohlcv_dataframe, ohlcv_fill_up_missing_data
-from freqtrade.data.dataprovider import DataProvider
-from freqtrade.data.history import get_timerange
-from freqtrade.enums import CandleType, ExitType, RunMode
-from freqtrade.exceptions import DependencyException, OperationalException
-from freqtrade.exchange import timeframe_to_next_date, timeframe_to_prev_date
-from freqtrade.exchange.exchange_utils import DECIMAL_PLACES, TICK_SIZE
-from freqtrade.optimize.backtest_caching import get_backtest_metadata_filename, get_strategy_run_id
-from freqtrade.optimize.backtesting import Backtesting
-from freqtrade.persistence import LocalTrade, Trade
-from freqtrade.resolvers import StrategyResolver
-from freqtrade.util.datetime_helpers import dt_utc
+from main import constants
+from main.commands.optimize_commands import setup_optimize_configuration, start_backtesting
+from main.configuration import TimeRange
+from main.data import history
+from main.data.btanalysis import BT_DATA_COLUMNS, evaluate_result_multi
+from main.data.converter import clean_ohlcv_dataframe, ohlcv_fill_up_missing_data
+from main.data.dataprovider import DataProvider
+from main.data.history import get_timerange
+from main.enums import CandleType, ExitType, RunMode
+from main.exceptions import DependencyException, OperationalException
+from main.exchange import timeframe_to_next_date, timeframe_to_prev_date
+from main.exchange.exchange_utils import DECIMAL_PLACES, TICK_SIZE
+from main.optimize.backtest_caching import get_backtest_metadata_filename, get_strategy_run_id
+from main.optimize.backtesting import Backtesting
+from main.persistence import LocalTrade, Trade
+from main.resolvers import StrategyResolver
+from main.util.datetime_helpers import dt_utc
 from tests.conftest import (
     CURRENT_TEST_STRATEGY,
     EXMS,

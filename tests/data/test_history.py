@@ -12,12 +12,12 @@ import pytest
 from pandas import DataFrame
 from pandas.testing import assert_frame_equal
 
-from freqtrade.configuration import TimeRange
-from freqtrade.constants import DATETIME_PRINT_FORMAT
-from freqtrade.data.converter import ohlcv_to_dataframe
-from freqtrade.data.history import get_datahandler
-from freqtrade.data.history.datahandlers.jsondatahandler import JsonDataHandler, JsonGzDataHandler
-from freqtrade.data.history.history_utils import (
+from main.configuration import TimeRange
+from main.constants import DATETIME_PRINT_FORMAT
+from main.data.converter import ohlcv_to_dataframe
+from main.data.history import get_datahandler
+from main.data.history.datahandlers.jsondatahandler import JsonDataHandler, JsonGzDataHandler
+from main.data.history.history_utils import (
     _download_pair_history,
     _download_trades_history,
     _load_cached_data_for_updating,
@@ -29,11 +29,11 @@ from freqtrade.data.history.history_utils import (
     refresh_data,
     validate_backtest_data,
 )
-from freqtrade.enums import CandleType, TradingMode
-from freqtrade.exchange import timeframe_to_minutes
-from freqtrade.misc import file_dump_json
-from freqtrade.resolvers import StrategyResolver
-from freqtrade.util import dt_ts, dt_utc
+from main.enums import CandleType, TradingMode
+from main.exchange import timeframe_to_minutes
+from main.misc import file_dump_json
+from main.resolvers import StrategyResolver
+from main.util import dt_ts, dt_utc
 from tests.conftest import (
     CURRENT_TEST_STRATEGY,
     EXMS,

@@ -8,14 +8,14 @@ import pytest
 from sqlalchemy import create_engine, select, text
 from sqlalchemy.schema import CreateTable
 
-from freqtrade.constants import DEFAULT_DB_PROD_URL
-from freqtrade.enums import TradingMode
-from freqtrade.exceptions import OperationalException
-from freqtrade.persistence import Trade, init_db
-from freqtrade.persistence.base import ModelBase
-from freqtrade.persistence.migrations import get_last_sequence_ids, set_sequence_ids
-from freqtrade.persistence.models import PairLock
-from freqtrade.persistence.trade_model import Order
+from main.constants import DEFAULT_DB_PROD_URL
+from main.enums import TradingMode
+from main.exceptions import OperationalException
+from main.persistence import Trade, init_db
+from main.persistence.base import ModelBase
+from main.persistence.migrations import get_last_sequence_ids, set_sequence_ids
+from main.persistence.models import PairLock
+from main.persistence.trade_model import Order
 from tests.conftest import log_has
 
 

@@ -2,9 +2,9 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from freqtrade.persistence import PairLocks
-from freqtrade.persistence.models import PairLock
-from freqtrade.util import dt_now
+from main.persistence import PairLocks
+from main.persistence.models import PairLock
+from main.util import dt_now
 
 
 @pytest.mark.parametrize("use_db", (False, True))

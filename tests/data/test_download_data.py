@@ -2,10 +2,10 @@ from unittest.mock import MagicMock, PropertyMock
 
 import pytest
 
-from freqtrade.configuration.config_setup import setup_utils_configuration
-from freqtrade.data.history.history_utils import download_data_main
-from freqtrade.enums import RunMode
-from freqtrade.exceptions import OperationalException
+from main.configuration.config_setup import setup_utils_configuration
+from main.data.history.history_utils import download_data_main
+from main.enums import RunMode
+from main.exceptions import OperationalException
 from tests.conftest import EXMS, log_has_re, patch_exchange
 
 

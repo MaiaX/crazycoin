@@ -6,12 +6,12 @@ import ccxt
 import pandas as pd
 import pytest
 
-from freqtrade.data.converter.trade_converter import trades_dict_to_list
-from freqtrade.enums import CandleType, MarginMode, TradingMode
-from freqtrade.exceptions import DependencyException, InvalidOrderException, OperationalException
-from freqtrade.exchange.exchange_utils_timeframe import timeframe_to_seconds
-from freqtrade.persistence import Trade
-from freqtrade.util.datetime_helpers import dt_from_ts, dt_ts, dt_utc
+from main.data.converter.trade_converter import trades_dict_to_list
+from main.enums import CandleType, MarginMode, TradingMode
+from main.exceptions import DependencyException, InvalidOrderException, OperationalException
+from main.exchange.exchange_utils_timeframe import timeframe_to_seconds
+from main.persistence import Trade
+from main.util.datetime_helpers import dt_from_ts, dt_ts, dt_utc
 from tests.conftest import EXMS, get_patched_exchange
 from tests.exchange.test_exchange import ccxt_exceptionhandlers
 

@@ -6,9 +6,9 @@ import numpy as np
 import pytest
 import rapidjson
 
-from freqtrade.constants import FTHYPT_FILEVERSION
-from freqtrade.exceptions import OperationalException
-from freqtrade.optimize.hyperopt_tools import HyperoptTools, hyperopt_serializer
+from main.constants import FTHYPT_FILEVERSION
+from main.exceptions import OperationalException
+from main.optimize.hyperopt_tools import HyperoptTools, hyperopt_serializer
 from tests.conftest import CURRENT_TEST_STRATEGY, log_has, log_has_re
 
 

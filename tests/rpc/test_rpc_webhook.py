@@ -6,10 +6,10 @@ from unittest.mock import MagicMock
 
 from requests import RequestException
 
-from freqtrade.enums import ExitType, RPCMessageType
-from freqtrade.rpc import RPC
-from freqtrade.rpc.discord import Discord
-from freqtrade.rpc.webhook import Webhook
+from main.enums import ExitType, RPCMessageType
+from main.rpc import RPC
+from main.rpc.discord import Discord
+from main.rpc.webhook import Webhook
 from tests.conftest import get_patched_freqtradebot, log_has
 
 

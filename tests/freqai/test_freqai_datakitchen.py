@@ -6,10 +6,10 @@ from unittest.mock import MagicMock
 import pandas as pd
 import pytest
 
-from freqtrade.configuration import TimeRange
-from freqtrade.data.dataprovider import DataProvider
-from freqtrade.exceptions import OperationalException
-from freqtrade.freqai.data_kitchen import FreqaiDataKitchen
+from main.configuration import TimeRange
+from main.data.dataprovider import DataProvider
+from main.exceptions import OperationalException
+from main.freqai.data_kitchen import FreqaiDataKitchen
 from tests.conftest import get_patched_exchange, is_mac
 from tests.freqai.conftest import (
     get_patched_data_kitchen,

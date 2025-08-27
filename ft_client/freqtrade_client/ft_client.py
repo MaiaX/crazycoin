@@ -9,8 +9,8 @@ from typing import Any
 
 import rapidjson
 
-from freqtrade_client import __version__
-from freqtrade_client.ft_rest_client import FtRestClient
+from main_client import __version__
+from main_client.ft_rest_client import FtRestClient
 
 
 logging.basicConfig(

@@ -3,8 +3,8 @@ requires = ["setuptools >= 64.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "freqtrade"
-dynamic = ["version"]
+name = "main"
+dynamic =["version"]
 
 authors = [
   {name = "Freqtrade Team"},
@@ -138,7 +138,36 @@ Documentation = "https://freqtrade.io"
 
 
 [project.scripts]
-freqtrade = "freqtrade.main:main"
+freqtrade = "main.main:main"
+main = "main.main:main"
+main-create-userdir = "main.commands.create_userdir:create_userdir"
+main-new-config = "main.commands.new_config:new_config"
+main-new-strategy = "main.commands.cli:new_strategy"
+main-new-hyperopt = "main.commands.cli:new_hyperopt"
+main-new-edge = "main.commands.cli:new_edge"
+main-list-strategies = "main.commands.list_data:list_strategies"
+main-list-hyperopts = "main.commands.list_data:list_hyperopts"
+main-list-markets = "main.commands.list_data:list_markets_pairs"
+main-list-timeframes = "main.commands.list_data:list_timeframes"
+main-list-exchanges = "main.commands.list_data:list_exchanges"
+main-list-hyperopt-loss = "main.commands.list_data:list_hyperopt_loss_functions"
+main-list-hyperopt-epochs = "main.commands.list_data:list_hyperopt_epochs"
+main-download-pairs = "main.commands.download_data:download_pairs"
+main-download-data = "main.commands.download_data:download_data"
+main-convert-trade-data = "main.commands.download_data:convert_trade_data"
+main-convert-ohlcv = "main.commands.download_data:convert_ohlcv_data"
+main-backtesting = "main.commands.backtesting_commands:start_backtesting"
+main-backtesting-show = "main.commands.backtesting_commands:start_show_trades"
+main-backtesting-history = "main.commands.backtesting_commands:start_backtesting_history"
+main-edge = "main.commands.edge_commands:start_edge"
+main-hyperopt = "main.commands.hyperopt_commands:start_hyperopt"
+main-hyperopt-list = "main.commands.hyperopt_commands:start_hyperopt_list"
+main-hyperopt-show = "main.commands.hyperopt_commands:start_hyperopt_show"
+main-test-pairlist = "main.commands.test_pairlist_commands:start_test_pairlist"
+main-plot-dataframe = "main.commands.plot_dataframe:start_plot_dataframe"
+main-plot-profit = "main.commands.plot_profit:start_plot_profit"
+main-webserver = "main.commands.webserver_commands:start_webserver"
+main-worker = "main.commands.worker_commands:start_worker"
 
 [tool.setuptools]
 include-package-data = true
@@ -146,12 +175,12 @@ zip-safe = false
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["freqtrade*"]
+include = ["main", "main.*"]
 exclude = ["tests", "tests.*", "user_data", "user_data*"]
 namespaces = true
 
 [tool.setuptools.dynamic]
-version = {attr = "freqtrade.__version__"}
+version = {attr = "main.__version__"}
 
 [tool.black]
 line-length = 100

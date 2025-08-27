@@ -1,16 +1,16 @@
 import pandas as pd
 import pytest
 
-from freqtrade.constants import DEFAULT_TRADES_COLUMNS
-from freqtrade.data.converter import populate_dataframe_with_trades
-from freqtrade.data.converter.orderflow import (
+from main.constants import DEFAULT_TRADES_COLUMNS
+from main.data.converter import populate_dataframe_with_trades
+from main.data.converter.orderflow import (
     ORDERFLOW_ADDED_COLUMNS,
     stacked_imbalance,
     timeframe_to_DateOffset,
     trades_to_volumeprofile_with_total_delta_bid_ask,
 )
-from freqtrade.data.converter.trade_converter import trades_list_to_df
-from freqtrade.data.dataprovider import DataProvider
+from main.data.converter.trade_converter import trades_list_to_df
+from main.data.dataprovider import DataProvider
 from tests.strategy.strats.strategy_test_v3 import StrategyTestV3
 
 
@@ -500,7 +500,7 @@ def test_analyze_with_orderflow(
     strategy.dp = DataProvider(default_conf_usdt, None, None)
 
     mocker.patch.object(strategy.dp, "trades", return_value=populate_dataframe_with_trades_trades)
-    import freqtrade.data.converter.orderflow as orderflow_module
+    import main.data.converter.orderflow as orderflow_module
 
     spy = mocker.spy(orderflow_module, "trades_to_volumeprofile_with_total_delta_bid_ask")
 

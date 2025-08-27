@@ -3,11 +3,11 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from freqtrade.enums import ExitType
-from freqtrade.exceptions import OperationalException
-from freqtrade.persistence import PairLocks, Trade
-from freqtrade.persistence.trade_model import Order
-from freqtrade.plugins.protectionmanager import ProtectionManager
+from main.enums import ExitType
+from main.exceptions import OperationalException
+from main.persistence import PairLocks, Trade
+from main.persistence.trade_model import Order
+from main.plugins.protectionmanager import ProtectionManager
 from tests.conftest import get_patched_freqtradebot, log_has_re
 
 

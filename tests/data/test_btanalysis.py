@@ -6,9 +6,9 @@ from zipfile import ZipFile
 import pytest
 from pandas import DataFrame, DateOffset, Timestamp, to_datetime
 
-from freqtrade.configuration import TimeRange
-from freqtrade.constants import LAST_BT_RESULT_FN
-from freqtrade.data.btanalysis import (
+from main.configuration import TimeRange
+from main.constants import LAST_BT_RESULT_FN
+from main.data.btanalysis import (
     BT_DATA_COLUMNS,
     analyze_trade_parallelism,
     extract_trades_of_period,
@@ -20,8 +20,8 @@ from freqtrade.data.btanalysis import (
     load_trades,
     load_trades_from_db,
 )
-from freqtrade.data.history import load_data, load_pair_history
-from freqtrade.data.metrics import (
+from main.data.history import load_data, load_pair_history
+from main.data.metrics import (
     calculate_cagr,
     calculate_calmar,
     calculate_csum,
@@ -36,8 +36,8 @@ from freqtrade.data.metrics import (
     combined_dataframes_with_rel_mean,
     create_cum_profit,
 )
-from freqtrade.exceptions import OperationalException
-from freqtrade.util import dt_utc
+from main.exceptions import OperationalException
+from main.util import dt_utc
 from tests.conftest import CURRENT_TEST_STRATEGY, create_mock_trades
 from tests.conftest_trades import MOCK_TRADE_COUNT
 

@@ -2,8 +2,8 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from freqtrade.enums.marginmode import MarginMode
-from freqtrade.leverage.liquidation_price import update_liquidation_prices
+from main.enums.marginmode import MarginMode
+from main.leverage.liquidation_price import update_liquidation_prices
 
 
 @pytest.mark.parametrize("dry_run", [False, True])

@@ -2,9 +2,9 @@ import shutil
 
 import pytest
 
-from freqtrade.persistence import Trade
-from freqtrade.util.migrations import migrate_binance_futures_data, migrate_data
-from freqtrade.util.migrations.binance_mig import migrate_binance_futures_names
+from main.persistence import Trade
+from main.util.migrations import migrate_binance_futures_data, migrate_data
+from main.util.migrations.binance_mig import migrate_binance_futures_names
 from tests.conftest import create_mock_trades_usdt, log_has
 
 

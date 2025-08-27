@@ -8,17 +8,17 @@ import pandas as pd
 import pytest
 from filelock import Timeout
 
-from freqtrade.commands.optimize_commands import setup_optimize_configuration, start_hyperopt
-from freqtrade.data.history import load_data
-from freqtrade.enums import ExitType, RunMode
-from freqtrade.exceptions import OperationalException
-from freqtrade.optimize.hyperopt import Hyperopt
-from freqtrade.optimize.hyperopt.hyperopt_auto import HyperOptAuto
-from freqtrade.optimize.hyperopt_tools import HyperoptTools
-from freqtrade.optimize.optimize_reports import generate_strategy_stats
-from freqtrade.optimize.space import SKDecimal, ft_IntDistribution
-from freqtrade.strategy import IntParameter
-from freqtrade.util import dt_utc
+from main.commands.optimize_commands import setup_optimize_configuration, start_hyperopt
+from main.data.history import load_data
+from main.enums import ExitType, RunMode
+from main.exceptions import OperationalException
+from main.optimize.hyperopt import Hyperopt
+from main.optimize.hyperopt.hyperopt_auto import HyperOptAuto
+from main.optimize.hyperopt_tools import HyperoptTools
+from main.optimize.optimize_reports import generate_strategy_stats
+from main.optimize.space import SKDecimal, ft_IntDistribution
+from main.strategy import IntParameter
+from main.util import dt_utc
 from tests.conftest import (
     CURRENT_TEST_STRATEGY,
     EXMS,

@@ -10,8 +10,8 @@ from unittest.mock import MagicMock
 import pytest
 import websockets
 
-from freqtrade.data.dataprovider import DataProvider
-from freqtrade.rpc.external_message_consumer import ExternalMessageConsumer
+from main.data.dataprovider import DataProvider
+from main.rpc.external_message_consumer import ExternalMessageConsumer
 from tests.conftest import log_has, log_has_re, log_has_when
 
 

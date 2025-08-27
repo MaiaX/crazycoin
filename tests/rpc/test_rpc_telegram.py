@@ -19,9 +19,9 @@ from sqlalchemy import select
 from telegram import Chat, Message, ReplyKeyboardMarkup, Update, User
 from telegram.error import BadRequest, NetworkError, TelegramError
 
-from freqtrade import __version__
-from freqtrade.constants import CANCEL_REASON
-from freqtrade.enums import (
+from main import __version__
+from main.constants import CANCEL_REASON
+from main.enums import (
     ExitType,
     MarketDirection,
     RPCMessageType,
@@ -29,15 +29,15 @@ from freqtrade.enums import (
     SignalDirection,
     State,
 )
-from freqtrade.exceptions import OperationalException
-from freqtrade.freqtradebot import FreqtradeBot
-from freqtrade.loggers import setup_logging
-from freqtrade.persistence import PairLocks, Trade
-from freqtrade.persistence.models import Order
-from freqtrade.rpc import RPC
-from freqtrade.rpc.rpc import RPCException
-from freqtrade.rpc.telegram import Telegram, authorized_only
-from freqtrade.util.datetime_helpers import dt_now
+from main.exceptions import OperationalException
+from main.freqtradebot import FreqtradeBot
+from main.loggers import setup_logging
+from main.persistence import PairLocks, Trade
+from main.persistence.models import Order
+from main.rpc import RPC
+from main.rpc.rpc import RPCException
+from main.rpc.telegram import Telegram, authorized_only
+from main.util.datetime_helpers import dt_now
 from tests.conftest import (
     CURRENT_TEST_STRATEGY,
     EXMS,

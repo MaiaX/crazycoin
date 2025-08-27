@@ -5,11 +5,11 @@ from unittest.mock import MagicMock, PropertyMock
 
 import pytest
 
-from freqtrade.commands.optimize_commands import start_recursive_analysis
-from freqtrade.data.history import get_timerange
-from freqtrade.exceptions import OperationalException
-from freqtrade.optimize.analysis.recursive import RecursiveAnalysis
-from freqtrade.optimize.analysis.recursive_helpers import RecursiveAnalysisSubFunctions
+from main.commands.optimize_commands import start_recursive_analysis
+from main.data.history import get_timerange
+from main.exceptions import OperationalException
+from main.optimize.analysis.recursive import RecursiveAnalysis
+from main.optimize.analysis.recursive_helpers import RecursiveAnalysisSubFunctions
 from tests.conftest import EXMS, get_args, log_has_re, patch_exchange
 
 

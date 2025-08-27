@@ -7,7 +7,7 @@ from unittest.mock import MagicMock
 import pandas as pd
 import pytest
 
-from freqtrade.misc import (
+from main.misc import (
     dataframe_to_json,
     deep_merge_dicts,
     file_dump_json,

@@ -6,13 +6,13 @@ import plotly.graph_objects as go
 import pytest
 from plotly.subplots import make_subplots
 
-from freqtrade.commands import start_plot_dataframe, start_plot_profit
-from freqtrade.configuration import TimeRange
-from freqtrade.data import history
-from freqtrade.data.btanalysis import load_backtest_data
-from freqtrade.data.metrics import create_cum_profit
-from freqtrade.exceptions import OperationalException
-from freqtrade.plot.plotting import (
+from main.commands import start_plot_dataframe, start_plot_profit
+from main.configuration import TimeRange
+from main.data import history
+from main.data.btanalysis import load_backtest_data
+from main.data.metrics import create_cum_profit
+from main.exceptions import OperationalException
+from main.plot.plotting import (
     add_areas,
     add_indicators,
     add_profit,
@@ -26,7 +26,7 @@ from freqtrade.plot.plotting import (
     plot_trades,
     store_plot_file,
 )
-from freqtrade.resolvers import StrategyResolver
+from main.resolvers import StrategyResolver
 from tests.conftest import get_args, log_has, log_has_re, patch_exchange
 
 

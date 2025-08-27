@@ -3,9 +3,9 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from freqtrade.exceptions import OperationalException
-from freqtrade.optimize.hyperopt_loss.hyperopt_loss_short_trade_dur import ShortTradeDurHyperOptLoss
-from freqtrade.resolvers.hyperopt_resolver import HyperOptLossResolver
+from main.exceptions import OperationalException
+from main.optimize.hyperopt_loss.hyperopt_loss_short_trade_dur import ShortTradeDurHyperOptLoss
+from main.resolvers.hyperopt_resolver import HyperOptLossResolver
 
 
 def test_hyperoptlossresolver_noname(default_conf):

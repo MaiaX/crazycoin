@@ -10,16 +10,16 @@ import joblib
 import pandas as pd
 import pytest
 
-from freqtrade.configuration import TimeRange
-from freqtrade.constants import BACKTEST_BREAKDOWNS, DATETIME_PRINT_FORMAT, LAST_BT_RESULT_FN
-from freqtrade.data import history
-from freqtrade.data.btanalysis import (
+from main.configuration import TimeRange
+from main.constants import BACKTEST_BREAKDOWNS, DATETIME_PRINT_FORMAT, LAST_BT_RESULT_FN
+from main.data import history
+from main.data.btanalysis import (
     get_latest_backtest_filename,
     load_backtest_data,
     load_backtest_stats,
 )
-from freqtrade.enums import ExitType
-from freqtrade.optimize.optimize_reports import (
+from main.enums import ExitType
+from main.optimize.optimize_reports import (
     generate_backtest_stats,
     generate_daily_stats,
     generate_pair_metrics,
@@ -31,15 +31,15 @@ from freqtrade.optimize.optimize_reports import (
     text_table_bt_results,
     text_table_strategy,
 )
-from freqtrade.optimize.optimize_reports.bt_output import text_table_tags
-from freqtrade.optimize.optimize_reports.optimize_reports import (
+from main.optimize.optimize_reports.bt_output import text_table_tags
+from main.optimize.optimize_reports.optimize_reports import (
     _get_resample_from_period,
     calc_streak,
     generate_tag_metrics,
 )
-from freqtrade.resolvers.strategy_resolver import StrategyResolver
-from freqtrade.util import dt_ts, format_duration
-from freqtrade.util.datetime_helpers import dt_from_ts, dt_utc
+from main.resolvers.strategy_resolver import StrategyResolver
+from main.util import dt_ts, format_duration
+from main.util.datetime_helpers import dt_from_ts, dt_utc
 from tests.conftest import CURRENT_TEST_STRATEGY, log_has_re
 from tests.data.test_history import _clean_test_file
 

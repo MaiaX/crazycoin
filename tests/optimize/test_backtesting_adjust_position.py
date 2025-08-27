@@ -6,12 +6,12 @@ from unittest.mock import MagicMock
 import pandas as pd
 import pytest
 
-from freqtrade.configuration import TimeRange
-from freqtrade.data import history
-from freqtrade.data.history import get_timerange
-from freqtrade.enums import ExitType
-from freqtrade.optimize.backtesting import Backtesting
-from freqtrade.util.datetime_helpers import dt_utc
+from main.configuration import TimeRange
+from main.data import history
+from main.data.history import get_timerange
+from main.enums import ExitType
+from main.optimize.backtesting import Backtesting
+from main.util.datetime_helpers import dt_utc
 from tests.conftest import EXMS, patch_exchange
 
 

@@ -7,12 +7,12 @@ from unittest.mock import MagicMock, PropertyMock
 
 import pytest
 
-from freqtrade.commands import Arguments
-from freqtrade.enums import State
-from freqtrade.exceptions import ConfigurationError, FreqtradeException, OperationalException
-from freqtrade.freqtradebot import FreqtradeBot
-from freqtrade.main import main
-from freqtrade.worker import Worker
+from main.commands import Arguments
+from main.enums import State
+from main.exceptions import ConfigurationError, FreqtradeException, OperationalException
+from main.freqtradebot import FreqtradeBot
+from main.main import main
+from main.worker import Worker
 from tests.conftest import (
     log_has,
     log_has_re,

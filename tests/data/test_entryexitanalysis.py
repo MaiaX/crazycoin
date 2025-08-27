@@ -4,11 +4,11 @@ from unittest.mock import MagicMock, PropertyMock
 import pandas as pd
 import pytest
 
-from freqtrade.commands.analyze_commands import start_analysis_entries_exits
-from freqtrade.commands.optimize_commands import start_backtesting
-from freqtrade.enums import ExitType
-from freqtrade.exceptions import OperationalException
-from freqtrade.optimize.backtesting import Backtesting
+from main.commands.analyze_commands import start_analysis_entries_exits
+from main.commands.optimize_commands import start_backtesting
+from main.enums import ExitType
+from main.exceptions import OperationalException
+from main.optimize.backtesting import Backtesting
 from tests.conftest import get_args, patch_exchange, patched_configuration_load_config_file
 
 

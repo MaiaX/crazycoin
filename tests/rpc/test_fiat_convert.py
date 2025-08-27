@@ -7,8 +7,8 @@ from unittest.mock import MagicMock
 import pytest
 from requests.exceptions import RequestException
 
-from freqtrade.rpc.fiat_convert import CryptoToFiatConverter
-from freqtrade.util.coin_gecko import FtCoinGeckoApi
+from main.rpc.fiat_convert import CryptoToFiatConverter
+from main.util.coin_gecko import FtCoinGeckoApi
 from tests.conftest import log_has, log_has_re
 
 

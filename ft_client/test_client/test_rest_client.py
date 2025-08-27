@@ -4,8 +4,8 @@ from unittest.mock import ANY, MagicMock
 import pytest
 from requests.exceptions import ConnectionError as RequestsConnectionError
 
-from freqtrade_client import FtRestClient
-from freqtrade_client.ft_client import add_arguments, main_exec
+from main_client import FtRestClient
+from main_client.ft_client import add_arguments, main_exec
 
 
 def log_has_re(line, logs):

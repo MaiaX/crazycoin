@@ -5,14 +5,14 @@ from unittest.mock import PropertyMock
 
 import pytest
 
-from freqtrade.commands.optimize_commands import setup_optimize_configuration
-from freqtrade.configuration.timerange import TimeRange
-from freqtrade.data import history
-from freqtrade.data.dataprovider import DataProvider
-from freqtrade.enums import RunMode
-from freqtrade.exceptions import OperationalException
-from freqtrade.freqai.data_kitchen import FreqaiDataKitchen
-from freqtrade.optimize.backtesting import Backtesting
+from main.commands.optimize_commands import setup_optimize_configuration
+from main.configuration.timerange import TimeRange
+from main.data import history
+from main.data.dataprovider import DataProvider
+from main.enums import RunMode
+from main.exceptions import OperationalException
+from main.freqai.data_kitchen import FreqaiDataKitchen
+from main.optimize.backtesting import Backtesting
 from tests.conftest import (
     CURRENT_TEST_STRATEGY,
     get_args,

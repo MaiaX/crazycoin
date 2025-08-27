@@ -1,8 +1,8 @@
 import pytest
 
-from freqtrade.exceptions import OperationalException
-from freqtrade.leverage import interest
-from freqtrade.util import FtPrecise
+from main.exceptions import OperationalException
+from main.leverage import interest
+from main.util import FtPrecise
 
 
 ten_mins = FtPrecise(1 / 6)

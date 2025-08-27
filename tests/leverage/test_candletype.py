@@ -1,6 +1,6 @@
 import pytest
 
-from freqtrade.enums import CandleType
+from main.enums import CandleType
 
 
 @pytest.mark.parametrize(

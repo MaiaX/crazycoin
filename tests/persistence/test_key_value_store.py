@@ -2,7 +2,7 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from freqtrade.persistence.key_value_store import KeyValueStore, set_startup_time
+from main.persistence.key_value_store import KeyValueStore, set_startup_time
 from tests.conftest import create_mock_trades_usdt
 
 
